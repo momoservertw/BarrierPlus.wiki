@@ -15,4 +15,4 @@
 * **[Place](https://github.com/momoservertw/BarrierPlus/wiki/Place)**
 * **[Destroy](https://github.com/momoservertw/BarrierPlus/wiki/Destroy)**
 ## **Other**
-* **[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)**
+* **[Location](https://github.com/momoservertw/BarrierPlus/wiki/Location)**
