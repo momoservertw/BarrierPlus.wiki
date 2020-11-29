@@ -40,18 +40,29 @@ Settings:
     * **Drop** - Enable "dropping items which destroyed by explosion".
 ***
 ## Groups
+> Permission: barrierplus.destroy.MATERIAL or barrierplus.destroy.*
 ```
 Groups:
   Bedrock:
       Enable: true
       Types:
         - BEDROCK
+      Menu:
+        Break: true
+        Drop: true
+      Vanilla:
+        Break: false
+        Drop: false
+      Explode:
+        Break: false
+        Drop: false
       Location:
         - world
       Prevent:
         Location:
           - Bedrock_World
           - Bedrock_Nether
+      
 ```
 * **Bedrock** - The custom group name.
 * **Types** - The [block types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
