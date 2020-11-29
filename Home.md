@@ -11,7 +11,7 @@
 **1. See - Display near blocks like barriers and structure_void.**  
 Holding your menu item and "left-click" the block or left-click the item on hand. It has cooldown system to prevent player abuse. You can also add any blocks you want and custom display particle.
 
-**2. Destroy - Break creative blocks like barrier and bedrock.**  
+**2. Destroy - Control blocks destroy conditions. The creative blocks can be broken by the menu.**  
 Just holding your menu item and "left-click + shift" on it. You can also add any blocks you want and toggle it's vanilla break event.
   
 **Conditions**  
