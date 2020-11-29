@@ -18,6 +18,7 @@ Settings:
   * **Message** - The cooldown message.
 ***
 ## Groups
+> Permission: barrierplus.see.MATERIAL or barrierplus.see.*
 ```
 Groups:
   Barrier:
