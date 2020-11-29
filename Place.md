@@ -1,8 +1,5 @@
 These creative blocks will need permission to place.
 ***
-**Index:**
-- [Groups](#Groups)
-***
 ## Groups
 ```
 Groups:
