@@ -1,5 +1,5 @@
 # BarrierPlus
-##  Minecraft server plugin
+## Plugin for Minecraft server
 ***Control blocks place and destroy conditions, and display nearly invisible blocks like barriers.***
 
 ![](https://i.imgur.com/lNF2hkA.png)
