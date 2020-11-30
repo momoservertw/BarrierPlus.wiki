@@ -1,6 +1,7 @@
 These creative blocks will need permission to place.
 ***
 ## Groups
+> Permission: barrierplus.place.MATERIAL or barrierplus.place.*
 ```
 Groups:
   Bedrock:
