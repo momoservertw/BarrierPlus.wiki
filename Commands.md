@@ -6,7 +6,7 @@
 - [/barrierplus buy](#barrierplus-buy)
 ***
 ＊<>: necessary, []: optional  
-### `/barrierplus`
+### `/barrierplus | /brp`
 Displays main command menu.
 ### `/barrierplus help`
 To show command menu.
