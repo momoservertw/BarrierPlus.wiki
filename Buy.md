@@ -4,7 +4,7 @@ To buy or give items.
 - [Groups](#Groups)
 ***
 ## Groups
-> Command: /barrierplus buy <MATERIAL> [player]  
+> Command: /barrierplus buy \<MATERIAL\> \[player\]  
 > Permission: barrierplus.command.buy  
 > Permission: barrierplus.buy.MATERIAL or barrierplus.buy.*  
 ```
