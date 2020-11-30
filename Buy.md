@@ -1,4 +1,4 @@
-To buy or give items.
+To buy blocks. Support money and points.
 ***
 **Index:**  
 - [Groups](#Groups)
