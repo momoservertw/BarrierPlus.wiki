@@ -1,4 +1,4 @@
-Display near creative blocks.
+Display near creative blocks like barriers.
 ***
 **Index:**
 - [Settings](#Settings)
