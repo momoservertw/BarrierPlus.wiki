@@ -58,15 +58,21 @@ Groups:
         Drop: false
       Location:
         - world
+      Conditions:
+        - "%server_name%=lobby"
       Prevent:
         Location:
           - Bedrock_World
           - Bedrock_Nether
+        Conditions:
+        - "%block_type%=STONE"
       
 ```
 * **Bedrock** - The custom group name.
 * **Types** - The [block types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
-* **Location** - The location of worlds. More information: "[Location](https://github.com/momoservertw/BarrierPlus/wiki/Location)".
+* **Location** - The location of worlds. More information: "[Location](https://github.com/momoservertw/CorePlus/wiki/Location)".
+* **Conditions** - The conditions of the event. More information: "[Conditions](https://github.com/momoservertw/CorePlus/wiki/Conditions)".
 * **Prevent**
   * **Location** - The location where can not break the blocks.
+  * **Conditions** - The conditions which would not break the blocks.
 ***
