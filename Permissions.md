@@ -16,4 +16,7 @@ barrierplus.place.* | Allows to place all blocks. More information: [Place](http
 barrierplus.Place.MATERIAL | Allows to place a blocks.
 barrierplus.destroy.* | Allows to destroy all blocks. More information: [Destroy](https://github.com/momoservertw/BarrierPlus/wiki/Destroy)
 barrierplus.destroy.MATERIAL | Allows to destroy a blocks.
+barrierplus.bypass.* | Bypass all limit.
+barrierplus.bypass.place.* | Bypass all limit of place features.
+barrierplus.bypass.destroy.* | Bypass all limit of destroy features.
 ***
